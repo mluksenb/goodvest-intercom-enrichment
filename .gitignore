@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+
+# Jamais de données client dans ce repo public
+data/
